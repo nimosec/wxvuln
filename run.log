@@ -92925,3 +92925,34 @@
 2026-12-21 11:16:08,523 - INFO - 已更新data.json，添加了 6 个URL
 2026-12-21 11:16:08,523 - INFO - 已创建每日报告: md/2026-12-21.md
 2026-12-21 11:16:08,523 - INFO - === 执行完成 ===
+2026-12-21 20:28:32,668 - INFO - === 开始执行微信文章归档工具 ===
+2026-12-21 20:28:32,669 - INFO - 数据文件: data.json
+2026-12-21 20:28:32,669 - INFO - 可执行文件: ./bin/wechatmp2markdown-v1.1.11_linux_amd64
+2026-12-21 20:28:32,669 - INFO - 文档目录: doc
+2026-12-21 20:28:32,785 - INFO - 已加载 55995 条历史记录
+2026-12-21 20:28:32,785 - INFO - === 开始今日拉取 ===
+2026-12-21 20:28:32,786 - INFO - 开始获取Doonsec RSS
+2026-12-21 20:28:32,786 - INFO - 目标日期: 2026-12-21
+2026-12-21 20:28:33,853 - INFO - Doonsec RSS请求成功
+2026-12-21 20:28:33,855 - ERROR - Doonsec RSS解析失败: mismatched tag: line 65, column 2
+2026-12-21 20:28:33,856 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-21.md
+2026-12-21 20:28:33,961 - INFO - ChainReactors md文件下载状态码: 404
+2026-12-21 20:28:33,961 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-21.md 状态码: 404
+2026-12-21 20:28:33,961 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2026/2026-12-21.md
+2026-12-21 20:28:34,090 - INFO - BruceFeIix md文件下载状态码: 200
+2026-12-21 20:28:34,091 - INFO - BruceFeIix获取到 17 个URL
+2026-12-21 20:28:34,091 - INFO - === 开始处理 2026-12-21 的数据 ===
+2026-12-21 20:28:34,091 - INFO - Doonsec原始数据: 0 个
+2026-12-21 20:28:34,091 - INFO - ChainReactors原始数据: 0 个
+2026-12-21 20:28:34,091 - INFO - BruceFeIix原始数据: 17 个
+2026-12-21 20:28:34,091 - INFO - 开始处理Doonsec数据...
+2026-12-21 20:28:34,091 - INFO - 开始处理ChainReactors数据...
+2026-12-21 20:28:34,091 - INFO - 开始处理BruceFeIix数据...
+2026-12-21 20:28:34,091 - INFO - 去重后共 11 个URL待处理，跳过 6 个重复URL
+2026-12-21 20:28:34,091 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 11 个
+2026-12-21 20:28:34,091 - INFO - === 开始关键词过滤 ===
+2026-12-21 20:28:34,092 - INFO - 关键词过滤: 匹配 0 个，跳过 11 个
+2026-12-21 20:28:34,092 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 0 个
+2026-12-21 20:28:34,092 - INFO - === 跳过二进制文件处理，只更新data.json ===
+2026-12-21 20:28:34,183 - INFO - 已更新data.json，添加了 0 个URL
+2026-12-21 20:28:34,183 - INFO - === 执行完成 ===
